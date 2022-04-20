@@ -17,5 +17,5 @@ This wiki will help you creating your own dialogues for the SpeakUp mod.
 ### **11. ["NOT" operator by using priorities](https://github.com/sergiodinapoli/SpeakUp/wiki/11.-%22NOT%22-operator-by-using-priorities)**
 ### **12. [Probabilities](https://github.com/sergiodinapoli/SpeakUp/wiki/12.-Probabilities)**
 ### **13. [Translation and some notes parameters](https://github.com/sergiodinapoli/SpeakUp/wiki/13.-Translation-and-some-small-notes-on-parameters)**
-### **14. [Plain text parameters list](https://github.com/sergiodinapoli/SpeakUp/wiki/13.-Parameters-list)**
-### **15. [Number parameters list](https://github.com/sergiodinapoli/SpeakUp/wiki/14.-Number-Parameters)**
+### **14. [Plain text parameters list](https://github.com/sergiodinapoli/SpeakUp/wiki/14.-Parameters-list)**
+### **15. [Number parameters list](https://github.com/sergiodinapoli/SpeakUp/wiki/15.-Number-Parameters)**
