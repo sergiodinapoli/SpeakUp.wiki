@@ -19,3 +19,4 @@ This wiki will help you creating your own dialogues for the SpeakUp mod.
 ### **13. [Translation and some notes parameters](https://github.com/sergiodinapoli/SpeakUp/wiki/13.-Translation-and-some-small-notes-on-parameters)**
 ### **14. [Plain text parameters list](https://github.com/sergiodinapoli/SpeakUp/wiki/14.-Plain-Text-Parameters)**
 ### **15. [Number parameters list](https://github.com/sergiodinapoli/SpeakUp/wiki/15.-Number-Parameters)**
+### **16. [Gossip](https://github.com/sergiodinapoli/SpeakUp/wiki/Gossip)**
